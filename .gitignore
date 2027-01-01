@@ -1,0 +1,6 @@
+.DS_Store
+.env
+wordpress-data/
+db-data/
+vendor/
+node_modules/
